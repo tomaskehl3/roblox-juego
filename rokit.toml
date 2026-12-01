@@ -1,0 +1,4 @@
+# Herramientas recomendadas para sincronizar con Roblox Studio (usando Rokit)
+# Instalar Rokit: https://github.com/rojo-rbx/rokit
+[tools]
+rojo = "rojo-rbx/rojo@7.4.4"
